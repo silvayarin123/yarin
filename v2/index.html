@@ -14,65 +14,51 @@
 <link rel="canonical" href="https://yarin-five.vercel.app/v2/">
 <title>Pedro Yarin | Orçamento, Plify, Wake e YouTube</title>
 <style>
-@font-face{font-family:Portfolio;src:url("/assets/fonts/portfolio-sans-book.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
-:root{color-scheme:dark;background:#101112;--almond:#f0e0c7;--linen:#eae6db;--derby:#4e1e15;--coffee:#21150c;--teak:#b48e69;--burnt:#cc6a2e;--clay:#c45a3a;--muted:#574337;--line:#c5b9a8}
+@font-face{font-family:Lufga;src:url("/v2/fonts/lufga-regular.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:Lufga;src:url("/v2/fonts/lufga-medium.woff") format("woff");font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:Lufga;src:url("/v2/fonts/lufga-bold.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Lufga;src:url("/v2/fonts/lufga-mediumitalic.woff") format("woff");font-weight:500;font-style:italic;font-display:swap}
+:root{color-scheme:dark;background:#101112;--page:#101112;--surface:#211a16;--ink:#21150c;--paper:#f0e0c7;--linen:#eae6db;--wood:#b48e69;--muted:#574337;--derby:#4e1e15;--type:Lufga,"Helvetica Neue",sans-serif}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:#101112;color:var(--linen);font:400 1rem/1.45 Portfolio,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,p{margin:0}
-a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
-a:focus-visible{outline:3px solid var(--almond);outline-offset:4px}
+body{margin:0;min-height:100vh;background:var(--page);color:var(--linen);font:400 1rem/1.45 var(--type);-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0}a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}a:focus-visible{outline:3px solid var(--paper);outline-offset:4px}
 main{width:min(calc(100% - 32px),446px);margin:auto;padding:clamp(28px,5.5vh,60px) 0 max(28px,env(safe-area-inset-bottom))}
-header{text-align:center;margin:0 auto 26px}
-.portrait{display:block;width:86px;height:86px;padding:4px;border:1.5px solid var(--teak);border-radius:50%;margin:0 auto 13px}
-.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 27%;border-radius:50%}
-h1{font-family:"Helvetica Neue",Arial,sans-serif;font-size:clamp(2.25rem,8.8vw,2.85rem);line-height:1;letter-spacing:-.067em;font-weight:700}
-.handle{display:inline-block;color:var(--almond);font-size:.91rem;padding:4px 8px 3px}.handle:hover{text-decoration:underline}
-.intro{color:var(--linen);font-size:1rem;margin-top:4px}
-.stack{display:grid;gap:17px}.card{display:grid;grid-template-rows:minmax(0,1fr) auto;aspect-ratio:1;min-height:310px;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:21px;background:var(--almond);color:var(--coffee);box-shadow:0 5px 17px #21150c12;transition:border-color .2s,transform .2s}
-@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:var(--teak)}.card:hover .cta{background:var(--coffee)}}
-.art{position:relative;overflow:hidden;isolation:isolate;margin:0}.art>img,.art>svg.back{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
-.topline{position:absolute;z-index:2;top:17px;left:19px;right:19px;display:flex;align-items:center;justify-content:space-between;color:inherit;font:600 .61rem/1.2 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
-.topline b{display:inline-flex;align-items:center;gap:7px;font:inherit}.topline b::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-.cover-one{background:#352019;color:var(--linen)}.cover-one img{object-position:55% 55%;filter:saturate(.82) sepia(.1)}
-.cover-one::after{position:absolute;content:"";inset:0;background:linear-gradient(90deg,#2b1114ef 0%,#2f171aa3 42%,#44201610 85%),linear-gradient(180deg,#231014c7 0%,transparent 43%)}
-.cover-one .topline{color:var(--linen)}.campaign{position:absolute;z-index:1;left:6.2%;bottom:10%;font:700 clamp(2rem,10vw,3.32rem)/.93 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.073em}.campaign em{font-weight:500;font-style:normal;color:var(--almond)}
-.cover-two{background:#f7efe3;color:var(--derby)}
-.cover-two .topline{color:var(--muted)}.plify-type{position:absolute;top:42%;left:6%;font:750 clamp(2.85rem,13vw,4.6rem)/.9 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.095em;z-index:1}
-.plify-type span{color:var(--derby)}.screen{position:absolute;left:56%;top:38%;width:71%;margin:0;transform:perspective(550px) rotateY(-12deg) rotateZ(-7deg);transform-origin:0 100%;border:4px solid #451c22;border-radius:9px;background:#fff;box-shadow:0 8px 32px #261116b0;overflow:hidden}
-.screen img{display:block;width:100%;height:auto}
-.cover-three{background:#101112;color:#f4f0e8;container-type:inline-size}
-.cover-three .wake-copper{object-position:50% 65%}
-.cover-three::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,17,18,.48),transparent 73%);pointer-events:none}
-.cover-three .topline{color:#f4f0e8}.cover-three .topline b::before{background:#c87952}
-.wake-sign{position:absolute;z-index:1;left:6%;top:47%;transform:translateY(-50%);width:64%;display:grid;justify-items:start}
-.wake-sign img{width:100%;height:auto;margin-left:-9%;filter:brightness(0) invert(.95)}
-.wake-sign span{display:flex;align-items:center;gap:8px;font:500 clamp(.63rem,3.2cqw,.86rem)/1.3 Portfolio,Arial,sans-serif;color:#f4f0e8}
-.wake-sign span::before{content:"";width:17px;height:2px;background:#c87952}
+header{text-align:center;margin:0 auto 26px}.portrait{display:block;width:88px;height:88px;padding:4px;border:1.5px solid var(--wood);border-radius:50%;margin:0 auto 13px}.portrait img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+h1{font-size:clamp(2.25rem,8.8vw,2.85rem);line-height:1;letter-spacing:-.055em;font-weight:700}.handle{display:inline-block;color:var(--paper);font-size:.91rem;font-weight:500;padding:4px 8px 3px}.handle:hover{text-decoration:underline}.intro{color:var(--linen);font-size:1rem;margin-top:4px}
+.stack{display:grid;gap:17px}.card{display:grid;grid-template-rows:minmax(0,1fr) auto;aspect-ratio:1;min-height:310px;isolation:isolate;overflow:hidden;border:1px solid #594a40;border-radius:21px;background:var(--paper);color:var(--ink);box-shadow:0 5px 17px #0002;transition:border-color .2s,transform .2s}
+@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:var(--wood)}.card:hover .cta{background:var(--ink)}}
+.art{position:relative;overflow:hidden;isolation:isolate;margin:0;container-type:inline-size;background:var(--surface);color:var(--paper)}
+.topline{position:absolute;z-index:3;inset:17px 6% auto;display:flex;align-items:center;justify-content:space-between;color:var(--paper);font:500 .65rem/1.2 var(--type);letter-spacing:.13em;text-transform:uppercase}
+.topline b{display:inline-flex;align-items:center;gap:7px;font:inherit}.topline b::before{content:"";width:6px;height:6px;background:var(--wood);border-radius:50%}
+.ed-title{position:absolute;z-index:2;left:6%;top:54%;transform:translateY(-50%);font:700 clamp(1.8rem,9.2cqw,2.65rem)/.97 var(--type);letter-spacing:-.065em}
+.ed-title em{font-weight:500;font-style:italic;color:var(--paper)}
+.photo-well{position:absolute;z-index:0;inset:24% 5% 8% auto;width:46%;background:var(--wood);overflow:hidden;border:1px solid #b48e6973}
+.photo-well img{display:block;width:100%;height:100%;object-fit:cover;filter:grayscale(1);mix-blend-mode:luminosity}
+.cover-one .photo-well{width:44%;border-radius:4px}.cover-one .photo-well img{object-position:70% 50%}.frame-corner{position:absolute;width:14%;height:16%;border:solid var(--paper);border-width:1px 0 0 1px;top:7%;left:7%}.frame-corner.end{inset:auto 7% 7% auto;transform:rotate(180deg)}
+.plify-type{font-size:clamp(2.6rem,14cqw,4rem)}.plify-type span{color:var(--wood)}
+.screen{position:absolute;left:52%;top:36%;width:66%;margin:0;transform:perspective(550px) rotateY(-15deg) rotateZ(-6deg);transform-origin:left center;border:4px solid #544337;border-radius:8px;background:var(--linen);box-shadow:0 9px 15px #0004;overflow:hidden}
+.screen img{display:block;width:100%;height:auto;filter:grayscale(1) sepia(.4)}.underlay{position:absolute;inset:31% -10% 4% 56%;border-block:1px solid #b48e694a;transform:rotate(-6deg)}
+.wake-path{position:absolute;inset:23% -4% 0 auto;width:54%;height:75%;color:var(--wood);pointer-events:none}
+.wake-sign{position:absolute;z-index:1;left:6%;top:54%;transform:translateY(-50%);width:56%;display:grid;justify-items:start}
+.wake-sign img{width:100%;height:auto;margin-left:-9%;filter:brightness(0) saturate(100%) invert(92%) sepia(17%) saturate(428%) hue-rotate(339deg) brightness(100%)}
+.wake-sign span{margin-top:6px;color:var(--paper);font:italic 500 clamp(.74rem,3.5cqw,.95rem)/1.2 var(--type)}
+.cover-four .photo-well{border-radius:40% 40% 5px 5px;width:42%}.cover-four .photo-well img{object-position:50% 21%}
+.yt-title{top:52%;font-size:clamp(1.75rem,8.9cqw,2.55rem)}.yt-by{position:absolute;left:6%;bottom:9%;color:var(--paper);font:500 clamp(.65rem,2.9cqw,.8rem)/1 var(--type)}
+.topline b.has-play::before{display:none}.has-play svg{width:16px;height:auto;fill:var(--wood)}
 .info{padding:17px 21px 18px;border-top:1px solid #4e1e151c;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-h2{font:650 clamp(1.55rem,6vw,1.85rem)/1.05 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.052em}
-.info p{font-size:.965rem;color:var(--muted);line-height:1.3;text-wrap:pretty}
-.cta{margin-top:6px;display:inline-flex;align-items:center;gap:8px;min-height:33px;padding:6px 13px;border-radius:99px;background:var(--derby);color:var(--linen);font:650 .805rem/1.2 Arial,sans-serif;transition:background .2s}
+h2{font-weight:700;font-size:clamp(1.55rem,6vw,1.85rem);line-height:1.05;letter-spacing:-.05em}
+.info p{font-size:.95rem;color:var(--muted);line-height:1.32;text-wrap:pretty}
+.cta{margin-top:6px;display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:6px 14px;border-radius:99px;background:var(--derby);color:var(--linen);font:500 .84rem/1.2 var(--type);transition:background .2s}
 .cta svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-footer{display:flex;justify-content:space-between;align-items:center;margin:25px 3px 0;color:var(--almond);font-size:.76rem}
-@media(max-width:360px){main{width:calc(100% - 24px)}.info{padding:14px 16px}.topline{top:14px;left:15px;right:15px}.portrait{width:75px;height:75px}}
+footer{display:flex;justify-content:space-between;align-items:center;margin:25px 3px 0;color:var(--paper);font-size:.76rem}
+@media(max-width:360px){main{width:calc(100% - 24px)}.info{padding:14px 16px}.topline{top:14px}.portrait{width:78px;height:78px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
-
-.cover-four{background:#f7f1e6;color:#21150c;container-type:inline-size}
-.cover-four .yt-portrait{left:auto;right:0;width:45%;object-fit:cover;object-position:50% 22%;z-index:0}
-.yt-meta{position:absolute;inset:7% 5% auto;display:flex;align-items:center;justify-content:space-between;z-index:1}
-.yt-word{display:inline-flex;gap:5px;align-items:center;font:700 clamp(12px,3.6cqw,16px)/1 Arial,sans-serif;letter-spacing:-.045em}
-.yt-word svg{width:1.35em;display:block}
-.yt-nr{font:700 9px/1.1 Arial,sans-serif;letter-spacing:.08em;background:#21150c;color:#fff;padding:4px 6px;border-radius:4px}
-.yt-headline{position:absolute;left:5%;top:47%;transform:translateY(-50%);font:750 clamp(24px,10cqw,45px)/.96 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.074em}
-.yt-headline em{font-style:normal;display:inline-block;position:relative}
-.yt-headline em::after{content:"";position:absolute;width:82%;height:3px;left:2%;bottom:-15%;background:#d4332c;transform:rotate(-2deg)}
-.yt-credit{position:absolute;bottom:8%;left:5%;color:#4e382b;font:600 clamp(10px,2.8cqw,13px)/1.2 Portfolio,Arial,sans-serif}
 </style>
 </head>
 <body>
 <main>
 <header>
-  <span class="portrait"><img src="/assets/pedro.webp" width="90" height="90" alt="Pedro Yarin"></span>
+  <span class="portrait"><img src="/v2/media/retrato-canal.webp" width="560" height="560" alt="Pedro Yarin"></span>
   <h1>Pedro Yarin</h1>
   <a class="handle" href="https://www.instagram.com/silvayarin/">@silvayarin</a>
   <p class="intro">Tráfego pago, vídeo e automação.</p>
@@ -80,9 +66,8 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
 <nav class="stack" aria-label="Links do Pedro">
   <a class="card" aria-labelledby="budget-title budget-action" href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20Instagram%20e%20quero%20um%20or%C3%A7amento.">
     <div class="art cover-one" aria-hidden="true">
-      <img src="/v2/media/bastidores.webp" width="900" height="673" fetchpriority="high" alt="">
-      <div class="topline"><b>Projetos</b><span>01 / 04</span></div>
-      <span class="campaign">Sua próxima<br><em>campanha.</em></span>
+      <div class="topline"><b>Projetos</b><span>01 / 04</span></div><div class="photo-well"><img src="/v2/media/bastidores.webp" width="900" height="673" fetchpriority="high" alt=""><i class="frame-corner"></i><i class="frame-corner end"></i></div>
+      <span class="ed-title">Sua próxima<br><em>campanha.</em></span>
     </div>
     <div class="info"><h2 id="budget-title">Orçamento</h2><p>Me conte o que você quer criar para a sua marca.</p>
       <span class="cta" id="budget-action"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.6a8.8 8.8 0 0 1-13 7.8L3 21l1.5-4.9A8.8 8.8 0 1 1 21 11.6Z"/><path d="M8.5 7.9c-.8 1 .1 3.4 2 5.3s4.4 2.7 5.4 1.9l.4-1.2-2-1-1 1c-1.5-.6-2.7-1.8-3.2-3.1l.8-1-1-2Z"/></svg>Falar no WhatsApp</span>
@@ -90,9 +75,7 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
   </a>
   <a class="card" aria-labelledby="plify-title plify-action" href="https://plifybr.vercel.app">
     <div class="art cover-two" aria-hidden="true">
-      <svg class="back" viewBox="0 0 446 280" preserveAspectRatio="xMidYMid slice" fill="none"><g stroke="#e8a178" stroke-opacity=".23" stroke-width=".85"><path d="M-30 190C55 298 124 280 213 215s130-100 274-38M-30 197C55 305 124 287 213 222s130-100 274-38M-30 204C55 312 124 294 213 229s130-100 274-38M-30 211C55 319 124 301 213 236s130-100 274-38M-30 218C55 326 124 308 213 243s130-100 274-38"/></g></svg>
-      <div class="topline"><b>Ferramenta</b><span>02 / 04</span></div>
-      <span class="plify-type">Plify<span>.</span></span><div class="screen"><img loading="lazy" width="700" height="398" src="/v2/media/plify-propostas.webp" alt=""></div>
+      <div class="topline"><b>Ferramenta</b><span>02 / 04</span></div><span class="underlay"></span><span class="ed-title plify-type">Plify<span>.</span></span><div class="screen"><img loading="lazy" width="700" height="398" src="/v2/media/plify-propostas.webp" alt=""></div>
     </div>
     <div class="info"><h2 id="plify-title">Plify</h2><p>Envie propostas por link e acompanhe seus contratos.</p>
       <span class="cta" id="plify-action">Conhecer a Plify <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5h10v10M19 5 6 18"/></svg></span>
@@ -100,9 +83,7 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
   </a>
   <a class="card" aria-labelledby="wake-title wake-action" href="https://www.instagram.com/wake.com.br/">
     <div class="art cover-three" aria-hidden="true">
-      <img class="wake-copper" src="/v2/media/wake-cobre.webp" width="700" height="875" alt="" loading="lazy">
-      <div class="topline"><b>Aceleradora</b><span>03 / 04</span></div>
-      <div class="wake-sign"><img src="/assets/wake.svg" width="1200" height="300" alt="" loading="lazy"><span>Clareza em movimento.</span></div>
+      <div class="topline"><b>Aceleradora</b><span>03 / 04</span></div><svg class="wake-path" viewBox="0 0 216 220" focusable="false" fill="none" preserveAspectRatio="xMidYMid meet"><g stroke="currentColor" stroke-linejoin="miter"><path stroke-width="2" d="m20 20 84 92-84 92"/><path stroke-width="2" d="m45 20 84 92-84 92"/><path stroke-width="2" d="m70 20 84 92-84 92"/><path stroke-width="13" d="m104 22 82 90-82 90"/><path opacity=".48" d="m132 20 84 92-84 92"/></g></svg><div class="wake-sign"><img src="/assets/wake.svg" width="1200" height="300" loading="lazy" alt=""><span>Clareza em movimento.</span></div>
     </div>
     <div class="info"><h2 id="wake-title">Wake Aceleradora</h2><p>Conheça os projetos e os bastidores da Wake.</p>
       <span class="cta" id="wake-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r=".7" fill="currentColor" stroke="none"/></svg>Ver no Instagram</span>
@@ -110,9 +91,7 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
   </a>
   <a class="card" aria-labelledby="youtube-title youtube-action" href="https://www.youtube.com/@Silvayarin">
     <div class="art cover-four" aria-hidden="true">
-      <img class="yt-portrait" src="/v2/media/retrato-canal.webp" width="560" height="560" loading="lazy" alt="">
-      <div class="yt-meta"><span class="yt-word"><svg viewBox="0 0 28 20" focusable="false"><rect width="28" height="20" rx="5.5" fill="#d92222"/><path d="M11 5.4 19 10l-8 4.6Z" fill="#fff"/></svg>YouTube</span><span class="yt-nr">04 / 04</span></div>
-      <span class="yt-headline">Marketing<br><em>na prática.</em></span><span class="yt-credit">Pedro Yarin · @Silvayarin</span>
+      <div class="topline"><b class="has-play"><svg focusable="false" viewBox="0 0 28 20"><path fill-rule="evenodd" d="M6 0h16a6 6 0 0 1 6 6v8a6 6 0 0 1-6 6H6a6 6 0 0 1-6-6V6a6 6 0 0 1 6-6Zm5 5.5v9L19 10Z"/></svg>YouTube</b><span>04 / 04</span></div><div class="photo-well"><img src="/v2/media/retrato-canal.webp" width="560" height="560" loading="lazy" alt=""></div><span class="ed-title yt-title">Marketing<br><em>na prática.</em></span><span class="yt-by">@Silvayarin</span>
     </div>
     <div class="info"><h2 id="youtube-title">YouTube</h2><p>Veja os vídeos que publico no canal @Silvayarin.</p>
       <span class="cta" id="youtube-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4.5"/><path d="m10 9 5 3-5 3Z" fill="currentColor" stroke="none"/></svg>Assistir no YouTube</span>
