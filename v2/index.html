@@ -51,8 +51,22 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
 @media(max-width:360px){main{width:calc(100% - 24px)}.info{padding:14px 16px}.topline{top:14px;left:15px;right:15px}.portrait{width:75px;height:75px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
 
-.cover-four{background:linear-gradient(127deg,#ecc5a5 0%,#d98a60 57%,var(--clay) 100%);color:#401420}
-.cover-four .yt-art{position:absolute;inset:17% 4% 1%;width:92%;height:82%;overflow:visible}
+.cover-four{background:radial-gradient(ellipse at 63% 28%,#f4d4b9 0%,#dda381 47%,#bd6c48 100%);color:#401420}
+.cover-four .topline{z-index:3}
+.yt-stage{position:absolute;inset:15% 2% 3%;display:grid;place-items:center;container-type:size}
+.yt-computer{width:82%;width:min(86%,153cqh);container-type:inline-size;transform:perspective(660px) rotateY(-9deg) rotateZ(-3deg);position:relative}
+.yt-computer::before{content:"";position:absolute;bottom:-2%;left:18%;width:68%;height:7%;background:#783f38;filter:blur(6px);border-radius:50%;opacity:.5}
+.yt-frame{position:relative;z-index:1;padding:1.6% 1.6% 2.7%;border-radius:3.8% / 6%;border:1px solid #674e49;background:linear-gradient(140deg,#4e403d,#20191b 23%,#171518 77%,#63514c);box-shadow:2px 4px 0 #4f3731,4px 8px 9px #50251d45}
+.yt-display{overflow:hidden;position:relative;aspect-ratio:1.87;border-radius:2% / 3.5%;background:#231516;color:#fff}
+.yt-bar{display:flex;align-items:center;gap:1.25%;height:14%;padding:0 4%;background:#281c1d;color:#fff5e9;font:700 3.15cqw/1 Arial,sans-serif;letter-spacing:-.045em}
+.yt-icon{width:5.5%;height:auto;flex:none}.yt-bar i{margin-left:auto;display:block;width:13%;height:18%;border:1px solid #795e5a;border-radius:20px}
+.yt-banner{height:86%;position:relative;overflow:hidden;background:#36171b}
+.yt-banner img{position:absolute;inset:0 0 0 auto;width:74%;height:100%;object-fit:cover;object-position:50% 34%}
+.yt-banner::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#37191d 0%,#37191d 22%,#37191df2 32%,#37191d9e 44%,transparent 61%)}
+.yt-sign{position:absolute;z-index:1;top:50%;left:6%;transform:translateY(-50%);font:700 10.9cqw/.87 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.08em;color:#f6f1e6}
+.yt-sign b{font-weight:inherit;color:#efbb94}.yt-sign small{display:block;margin-top:12%;font:500 3.2cqw/1 Portfolio,Arial,sans-serif;letter-spacing:.005em;color:#f6f1e6}
+.yt-neck{position:relative;width:17%;height:6cqw;margin:0 auto;background:linear-gradient(90deg,#755950,#c3a799 40%,#aa887a 75%,#70544b);clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
+.yt-foot{position:relative;height:2.2cqw;width:37%;margin:-.4% auto 0;border-radius:65% 65% 14% 14%;background:linear-gradient(#dec1ae,#a8806e 60%,#71544b)}
 </style>
 </head>
 <body>
@@ -97,17 +111,18 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
   <a class="card" aria-labelledby="youtube-title youtube-action" href="https://www.youtube.com/@Silvayarin">
     <div class="art cover-four" aria-hidden="true">
       <div class="topline"><b>Canal</b><span>04 / 04</span></div>
-      <svg class="yt-art" viewBox="0 0 400 226" fill="none" focusable="false">
-        <g stroke="#772c31" stroke-width="1.4" opacity=".6"><path d="M34 52V38h19m294 0h19v14M34 163v14h19m294 0h19v-14"/><path d="M45 107h10m295 0h10" /></g>
-        <g transform="rotate(-7 200 120)">
-          <rect x="124" y="69" width="168" height="111" rx="21" fill="#63342c" opacity=".19"/>
-          <rect x="116" y="61" width="168" height="111" rx="21" fill="#4b1222"/>
-          <path d="M117 83h166" stroke="#88493f" stroke-width="1.25"/>
-          <g fill="#efbb94"><circle cx="132" cy="73" r="2.6"/><circle cx="142" cy="73" r="2.6"/><circle cx="152" cy="73" r="2.6"/></g>
-          <path d="M187 97a2.8 2.8 0 0 1 4.2-2.4l33 18.9a2.8 2.8 0 0 1 0 4.9l-33 18.9a2.8 2.8 0 0 1-4.2-2.4Z" fill="#f6f1e6"/>
-          <path d="M133 154h134" stroke="#865145" stroke-width="2.4" stroke-linecap="round"/><path d="M133 154h42" stroke="#efbb94" stroke-width="2.4" stroke-linecap="round"/><circle cx="175" cy="154" r="3.8" fill="#f6f1e6"/>
-        </g>
-      </svg>
+      <div class="yt-stage">
+        <div class="yt-computer">
+          <div class="yt-frame"><div class="yt-display">
+            <div class="yt-bar"><svg class="yt-icon" viewBox="0 0 28 20" focusable="false"><rect width="28" height="20" rx="5" fill="#ed3730"/><path d="M11 5.4 19 10l-8 4.6Z" fill="white"/></svg>YouTube<i></i></div>
+            <div class="yt-banner">
+              <img src="/assets/pedro-capa-horizontal.webp" width="1983" height="793" loading="lazy" alt="">
+              <span class="yt-sign">Pedro<br><b>Yarin.</b><small>@Silvayarin</small></span>
+            </div>
+          </div></div>
+          <div class="yt-neck"></div><div class="yt-foot"></div>
+        </div>
+      </div>
     </div>
     <div class="info"><h2 id="youtube-title">YouTube</h2><p>Veja os vídeos que publico no canal @Silvayarin.</p>
       <span class="cta" id="youtube-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4.5"/><path d="m10 9 5 3-5 3Z" fill="currentColor" stroke="none"/></svg>Assistir no YouTube</span>
