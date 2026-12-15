@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#eae6db">
+<meta name="theme-color" content="#101112">
 <meta name="description" content="Fale com Pedro Yarin sobre a sua próxima campanha, conheça a Plify, acompanhe a Wake e assista aos vídeos no YouTube.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -15,19 +15,19 @@
 <title>Pedro Yarin | Orçamento, Plify, Wake e YouTube</title>
 <style>
 @font-face{font-family:Portfolio;src:url("/assets/fonts/portfolio-sans-book.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
-:root{color-scheme:light;background:#eae6db;--almond:#f0e0c7;--linen:#eae6db;--derby:#4e1e15;--coffee:#21150c;--teak:#b48e69;--burnt:#cc6a2e;--clay:#c45a3a;--olive:#60654a;--muted:#574337;--line:#c5b9a8}
+:root{color-scheme:dark;background:#101112;--almond:#f0e0c7;--linen:#eae6db;--derby:#4e1e15;--coffee:#21150c;--teak:#b48e69;--burnt:#cc6a2e;--clay:#c45a3a;--muted:#574337;--line:#c5b9a8}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;min-height:100vh;background:var(--linen);color:var(--coffee);font:400 1rem/1.45 Portfolio,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;min-height:100vh;background:#101112;color:var(--linen);font:400 1rem/1.45 Portfolio,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 h1,h2,p{margin:0}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
-a:focus-visible{outline:3px solid var(--derby);outline-offset:4px}
+a:focus-visible{outline:3px solid var(--almond);outline-offset:4px}
 main{width:min(calc(100% - 32px),446px);margin:auto;padding:clamp(28px,5.5vh,60px) 0 max(28px,env(safe-area-inset-bottom))}
 header{text-align:center;margin:0 auto 26px}
 .portrait{display:block;width:86px;height:86px;padding:4px;border:1.5px solid var(--teak);border-radius:50%;margin:0 auto 13px}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 27%;border-radius:50%}
 h1{font-family:"Helvetica Neue",Arial,sans-serif;font-size:clamp(2.25rem,8.8vw,2.85rem);line-height:1;letter-spacing:-.067em;font-weight:700}
-.handle{display:inline-block;color:var(--derby);font-size:.91rem;padding:4px 8px 3px}.handle:hover{text-decoration:underline}
-.intro{color:var(--muted);font-size:1rem;margin-top:4px}
+.handle{display:inline-block;color:var(--almond);font-size:.91rem;padding:4px 8px 3px}.handle:hover{text-decoration:underline}
+.intro{color:var(--linen);font-size:1rem;margin-top:4px}
 .stack{display:grid;gap:17px}.card{display:grid;grid-template-rows:minmax(0,1fr) auto;aspect-ratio:1;min-height:310px;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:21px;background:var(--almond);color:var(--coffee);box-shadow:0 5px 17px #21150c12;transition:border-color .2s,transform .2s}
 @media(hover:hover){.card:hover{transform:translateY(-3px);border-color:var(--teak)}.card:hover .cta{background:var(--coffee)}}
 .art{position:relative;overflow:hidden;isolation:isolate;margin:0}.art>img,.art>svg.back{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
@@ -40,33 +40,33 @@ h1{font-family:"Helvetica Neue",Arial,sans-serif;font-size:clamp(2.25rem,8.8vw,2
 .cover-two .topline{color:var(--muted)}.plify-type{position:absolute;top:42%;left:6%;font:750 clamp(2.85rem,13vw,4.6rem)/.9 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.095em;z-index:1}
 .plify-type span{color:var(--derby)}.screen{position:absolute;left:56%;top:38%;width:71%;margin:0;transform:perspective(550px) rotateY(-12deg) rotateZ(-7deg);transform-origin:0 100%;border:4px solid #451c22;border-radius:9px;background:#fff;box-shadow:0 8px 32px #261116b0;overflow:hidden}
 .screen img{display:block;width:100%;height:auto}
-.cover-three{background:var(--olive);color:var(--linen)}.cover-three svg.back{color:#888c6b;opacity:.76}
-.wake-mark{position:absolute;inset:28% 0 16%;display:grid;place-items:center}.wake-mark img{display:block;width:80%;height:auto;filter:brightness(0) saturate(100%) invert(95%) sepia(8%) saturate(310%) hue-rotate(353deg) brightness(100%)}
+.cover-three{background:#101112;color:#f4f0e8;container-type:inline-size}
+.cover-three .wake-copper{object-position:50% 65%}
+.cover-three::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,17,18,.48),transparent 73%);pointer-events:none}
+.cover-three .topline{color:#f4f0e8}.cover-three .topline b::before{background:#c87952}
+.wake-sign{position:absolute;z-index:1;left:6%;top:47%;transform:translateY(-50%);width:64%;display:grid;justify-items:start}
+.wake-sign img{width:100%;height:auto;margin-left:-9%;filter:brightness(0) invert(.95)}
+.wake-sign span{display:flex;align-items:center;gap:8px;font:500 clamp(.63rem,3.2cqw,.86rem)/1.3 Portfolio,Arial,sans-serif;color:#f4f0e8}
+.wake-sign span::before{content:"";width:17px;height:2px;background:#c87952}
 .info{padding:17px 21px 18px;border-top:1px solid #4e1e151c;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
 h2{font:650 clamp(1.55rem,6vw,1.85rem)/1.05 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.052em}
 .info p{font-size:.965rem;color:var(--muted);line-height:1.3;text-wrap:pretty}
 .cta{margin-top:6px;display:inline-flex;align-items:center;gap:8px;min-height:33px;padding:6px 13px;border-radius:99px;background:var(--derby);color:var(--linen);font:650 .805rem/1.2 Arial,sans-serif;transition:background .2s}
 .cta svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-footer{display:flex;justify-content:space-between;align-items:center;margin:25px 3px 0;color:var(--muted);font-size:.76rem}
+footer{display:flex;justify-content:space-between;align-items:center;margin:25px 3px 0;color:var(--almond);font-size:.76rem}
 @media(max-width:360px){main{width:calc(100% - 24px)}.info{padding:14px 16px}.topline{top:14px;left:15px;right:15px}.portrait{width:75px;height:75px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
 
-.cover-four{background:#e3d7c8;color:var(--coffee)}
-.cover-four .topline{z-index:3}
-.yt-stage{position:absolute;inset:15% 2% 3%;display:grid;place-items:center;container-type:size}
-.yt-computer{width:82%;width:min(86%,153cqh);container-type:inline-size;transform:perspective(660px) rotateY(-9deg) rotateZ(-3deg);position:relative}
-.yt-computer::before{content:"";position:absolute;bottom:-2%;left:18%;width:68%;height:7%;background:#783f38;filter:blur(6px);border-radius:50%;opacity:.5}
-.yt-frame{position:relative;z-index:1;padding:1.6% 1.6% 2.7%;border-radius:3.8% / 6%;border:1px solid #674e49;background:linear-gradient(140deg,#4e403d,#20191b 23%,#171518 77%,#63514c);box-shadow:2px 4px 0 #4f3731,4px 8px 9px #50251d45}
-.yt-display{overflow:hidden;position:relative;aspect-ratio:1.87;border-radius:2% / 3.5%;background:#231516;color:#fff}
-.yt-bar{display:flex;align-items:center;gap:1.25%;height:14%;padding:0 4%;background:#281c1d;color:#fff5e9;font:700 3.15cqw/1 Arial,sans-serif;letter-spacing:-.045em}
-.yt-icon{width:5.5%;height:auto;flex:none}.yt-bar i{margin-left:auto;display:block;width:13%;height:18%;border:1px solid #795e5a;border-radius:20px}
-.yt-banner{height:86%;position:relative;overflow:hidden;background:var(--coffee)}
-.yt-banner img{position:absolute;inset:0 0 0 auto;width:62%;height:100%;object-fit:cover;object-position:50% 14%}
-.yt-banner::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(90deg,#21150c 0%,#21150c 28%,#21150cfc 38%,#21150c99 45%,transparent 57%)}
-.yt-sign{position:absolute;z-index:1;top:50%;left:6%;transform:translateY(-50%);font:700 10.9cqw/.87 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.08em;color:var(--linen)}
-.yt-sign b{font-weight:inherit;color:var(--almond)}.yt-sign small{display:block;margin-top:12%;font:500 3.2cqw/1 Portfolio,Arial,sans-serif;letter-spacing:.005em;color:var(--linen)}
-.yt-neck{position:relative;width:17%;height:6cqw;margin:0 auto;background:linear-gradient(90deg,#755950,#c3a799 40%,#aa887a 75%,#70544b);clip-path:polygon(12% 0,88% 0,100% 100%,0 100%)}
-.yt-foot{position:relative;height:2.2cqw;width:37%;margin:-.4% auto 0;border-radius:65% 65% 14% 14%;background:linear-gradient(#dec1ae,#a8806e 60%,#71544b)}
+.cover-four{background:#f7f1e6;color:#21150c;container-type:inline-size}
+.cover-four .yt-portrait{left:auto;right:0;width:45%;object-fit:cover;object-position:50% 22%;z-index:0}
+.yt-meta{position:absolute;inset:7% 5% auto;display:flex;align-items:center;justify-content:space-between;z-index:1}
+.yt-word{display:inline-flex;gap:5px;align-items:center;font:700 clamp(12px,3.6cqw,16px)/1 Arial,sans-serif;letter-spacing:-.045em}
+.yt-word svg{width:1.35em;display:block}
+.yt-nr{font:700 9px/1.1 Arial,sans-serif;letter-spacing:.08em;background:#21150c;color:#fff;padding:4px 6px;border-radius:4px}
+.yt-headline{position:absolute;left:5%;top:47%;transform:translateY(-50%);font:750 clamp(24px,10cqw,45px)/.96 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.074em}
+.yt-headline em{font-style:normal;display:inline-block;position:relative}
+.yt-headline em::after{content:"";position:absolute;width:82%;height:3px;left:2%;bottom:-15%;background:#d4332c;transform:rotate(-2deg)}
+.yt-credit{position:absolute;bottom:8%;left:5%;color:#4e382b;font:600 clamp(10px,2.8cqw,13px)/1.2 Portfolio,Arial,sans-serif}
 </style>
 </head>
 <body>
@@ -100,9 +100,9 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
   </a>
   <a class="card" aria-labelledby="wake-title wake-action" href="https://www.instagram.com/wake.com.br/">
     <div class="art cover-three" aria-hidden="true">
-      <svg class="back" viewBox="0 0 446 280" preserveAspectRatio="xMidYMid slice" fill="none"><g stroke="currentColor" stroke-width="1.35" transform="rotate(-27 310 160)"><ellipse cx="355" cy="202" rx="245" ry="84"/><ellipse cx="355" cy="202" rx="254" ry="91"/><ellipse cx="355" cy="202" rx="263" ry="98"/><ellipse cx="355" cy="202" rx="272" ry="105"/><ellipse cx="355" cy="202" rx="281" ry="112"/><ellipse cx="355" cy="202" rx="290" ry="119"/><ellipse cx="355" cy="202" rx="299" ry="126"/><ellipse cx="355" cy="202" rx="308" ry="133"/><ellipse cx="355" cy="202" rx="317" ry="140"/><ellipse cx="355" cy="202" rx="326" ry="147"/></g></svg>
+      <img class="wake-copper" src="/v2/media/wake-cobre.webp" width="700" height="875" alt="" loading="lazy">
       <div class="topline"><b>Aceleradora</b><span>03 / 04</span></div>
-      <span class="wake-mark"><img src="/assets/wake.svg" width="1200" height="300" loading="lazy" alt=""></span>
+      <div class="wake-sign"><img src="/assets/wake.svg" width="1200" height="300" alt="" loading="lazy"><span>Clareza em movimento.</span></div>
     </div>
     <div class="info"><h2 id="wake-title">Wake Aceleradora</h2><p>Conheça os projetos e os bastidores da Wake.</p>
       <span class="cta" id="wake-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r=".7" fill="currentColor" stroke="none"/></svg>Ver no Instagram</span>
@@ -110,19 +110,9 @@ footer{display:flex;justify-content:space-between;align-items:center;margin:25px
   </a>
   <a class="card" aria-labelledby="youtube-title youtube-action" href="https://www.youtube.com/@Silvayarin">
     <div class="art cover-four" aria-hidden="true">
-      <div class="topline"><b>Canal</b><span>04 / 04</span></div>
-      <div class="yt-stage">
-        <div class="yt-computer">
-          <div class="yt-frame"><div class="yt-display">
-            <div class="yt-bar"><svg class="yt-icon" viewBox="0 0 28 20" focusable="false"><rect width="28" height="20" rx="5" fill="#ed3730"/><path d="M11 5.4 19 10l-8 4.6Z" fill="white"/></svg>YouTube<i></i></div>
-            <div class="yt-banner">
-              <img src="/v2/media/retrato-canal.webp" width="560" height="560" loading="lazy" alt="">
-              <span class="yt-sign">Pedro<br><b>Yarin.</b><small>@Silvayarin</small></span>
-            </div>
-          </div></div>
-          <div class="yt-neck"></div><div class="yt-foot"></div>
-        </div>
-      </div>
+      <img class="yt-portrait" src="/v2/media/retrato-canal.webp" width="560" height="560" loading="lazy" alt="">
+      <div class="yt-meta"><span class="yt-word"><svg viewBox="0 0 28 20" focusable="false"><rect width="28" height="20" rx="5.5" fill="#d92222"/><path d="M11 5.4 19 10l-8 4.6Z" fill="#fff"/></svg>YouTube</span><span class="yt-nr">04 / 04</span></div>
+      <span class="yt-headline">Marketing<br><em>na prática.</em></span><span class="yt-credit">Pedro Yarin · @Silvayarin</span>
     </div>
     <div class="info"><h2 id="youtube-title">YouTube</h2><p>Veja os vídeos que publico no canal @Silvayarin.</p>
       <span class="cta" id="youtube-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4.5"/><path d="m10 9 5 3-5 3Z" fill="currentColor" stroke="none"/></svg>Assistir no YouTube</span>
