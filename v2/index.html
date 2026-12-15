@@ -1,120 +1,97 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pedro Yarin · Tráfego, vídeo e automação</title>
-<meta name="description" content="Estratégia, vídeo e tecnologia para a sua marca ganhar visibilidade e conquistar clientes. Londrina, PR.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0c0e0b">
+<meta name="description" content="Fale com Pedro Yarin sobre a sua próxima campanha, conheça a Plify e acompanhe a aceleradora Wake.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pedro Yarin · Tráfego, vídeo e automação">
-<meta property="og:description" content="Estratégia, vídeo e tecnologia para a sua marca ganhar visibilidade e conquistar clientes.">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Pedro Yarin | Orçamentos, Plify e Wake">
+<meta property="og:description" content="Tráfego pago, produção de vídeo e automação. Os links do @silvayarin em um só lugar.">
 <meta property="og:image" content="https://yarin-five.vercel.app/assets/pedro-capa-horizontal.webp">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F4F0E8">
+<link rel="canonical" href="https://yarin-five.vercel.app/v2/">
+<title>Pedro Yarin | Orçamentos, Plify e Wake</title>
 <style>
-/* VOICE: Pedro, direto e próximo — quem chegou pela bio quer um botão, não um texto.
-   IDEA: link na bio feito como um cartão de papel: rosto, uma frase e caminhos grandes de tocar.
-   PICTURE: retrato redondo com anel de cobre e a dobra de cobre como faixa no topo.
-   COLOUR and TYPE: papel #F4F0E8 de fundo, grafite #101112, cobre #C87952; Nimbus Sans.
-   LAYOUT: coluna estreita centrada (máx. 480px), botões empilhados, tudo em menos de duas telas. */
-@font-face{font-family:"Nimbus";src:url(https://wake-painel.vercel.app/assets/nimbus.woff) format("woff");font-display:swap}
-:root{--g:#101112;--p:#F4F0E8;--b:#fbf9f5;--c:#C87952;--ct:#965133;--m:#6b6760;--ln:rgba(16,17,18,.12)}
-*{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--p);color:var(--g);font:16px/1.5 "Nimbus","Helvetica Neue",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit;text-decoration:none}
-h1,h2,p{margin:0;font-weight:400}
-.capa{height:150px;background:#101112 url(https://wake-agencia.vercel.app/assets/copper-fold.webp) center 40%/cover}
-.col{max-width:480px;margin:0 auto;padding:0 18px calc(40px + env(safe-area-inset-bottom))}
-/* perfil */
-.perfil{text-align:center;margin-top:-62px}
-.foto{width:124px;height:124px;border-radius:50%;padding:4px;background:conic-gradient(var(--c),#e3a47f,var(--ct),var(--c));margin:0 auto;display:block}
-.foto img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 22%;border:3px solid var(--p);display:block}
-.perfil h1{font-size:40px;line-height:1;letter-spacing:-.035em;margin-top:16px}
-.arroba{display:inline-block;margin-top:6px;color:var(--m);font-size:15px}
-.papeis{display:flex;justify-content:center;gap:8px;margin-top:14px;flex-wrap:wrap}
-.papeis span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--ln);border-radius:99px;padding:6px 11px;background:var(--b)}
-.perfil p{font-size:17px;line-height:1.4;margin:16px auto 0;max-width:32ch;color:#2c2b29}
-/* links */
-.links{display:grid;gap:10px;margin-top:26px}
-.lk{display:grid;grid-template-columns:48px 1fr 22px;gap:14px;align-items:center;background:var(--b);border:1px solid var(--ln);border-radius:18px;padding:12px 16px 12px 12px;min-height:72px;transition:transform .15s,border-color .15s,background .15s}
-.lk:hover{transform:translateY(-2px);border-color:var(--c)}
-.lk:active{transform:scale(.99)}
-.lk .ic{width:48px;height:48px;border-radius:14px;background:var(--p);display:grid;place-items:center;color:var(--ct)}
-.lk .ic svg{width:24px;height:24px}
-.lk b{display:block;font-weight:400;font-size:18px;line-height:1.15;letter-spacing:-.01em}
-.lk small{display:block;color:var(--m);font-size:14px;margin-top:3px}
-.lk .seta{color:var(--m);font-size:18px}
-.lk.pri{background:var(--g);color:var(--p);border-color:var(--g)}
-.lk.pri .ic{background:var(--c);color:var(--g)}
-.lk.pri small,.lk.pri .seta{color:#bdb8af}
-.lk.pri:hover{background:#1d1e20}
-/* marcas */
-.marcas{margin-top:34px;background:var(--g);color:var(--p);border-radius:22px;padding:22px 0 24px;overflow:hidden}
-.marcas .t{padding:0 16px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#bdb8af;text-align:center;margin-bottom:18px}
-.rail{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
-.trk{display:flex;align-items:center;gap:40px;width:max-content;animation:roda 38s linear infinite}
-.trk img{display:block;flex:none;height:var(--h);filter:brightness(0) invert(1);opacity:.88}
-@keyframes roda{to{transform:translateX(-50%)}}
-/* segmentos */
-.seg{margin-top:28px;text-align:center}
-.seg .t{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--m)}
-.seg div{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:12px}
-.seg span{font-size:14px;padding:7px 12px;border-radius:99px;background:var(--b);border:1px solid var(--ln)}
-footer{text-align:center;margin-top:34px;font-size:13px;color:var(--m)}
-footer b{display:block;font-weight:400;color:var(--g);font-size:15px;margin-bottom:4px}
-:focus-visible{outline:2px solid var(--c);outline-offset:3px}
-@media (min-width:700px){.capa{height:220px}.perfil{margin-top:-74px}.foto{width:148px;height:148px}.perfil h1{font-size:48px}}
-@media (prefers-reduced-motion:reduce){.trk{animation:none}.lk{transition:none}}
+@font-face{font-family:Portfolio;src:url("/assets/fonts/portfolio-sans-book.woff") format("woff");font-style:normal;font-weight:400;font-display:swap}
+:root{color-scheme:dark;--ink:#0c0e0b;--panel:#191c17;--white:#f5f6ef;--muted:#bdc1b7;--lime:#d1f778;--line:#34392f}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(ellipse 620px 430px at 50% -70px,#263021 0,transparent 85%),var(--ink);color:var(--white);font:400 1rem/1.45 Portfolio,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,p{margin:0}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid var(--lime);outline-offset:4px}
+main{width:min(calc(100% - 32px),446px);margin:auto;padding:clamp(28px,5.5vh,60px) 0 max(28px,env(safe-area-inset-bottom))}
+header{text-align:center;margin:0 auto 26px}
+.portrait{display:block;width:86px;height:86px;padding:4px;border:1.5px solid var(--lime);border-radius:50%;margin:0 auto 13px}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 27%;border-radius:50%}
+h1{font-family:"Helvetica Neue",Arial,sans-serif;font-size:clamp(2.25rem,8.8vw,2.85rem);line-height:1;letter-spacing:-.067em;font-weight:700}
+.handle{display:inline-block;color:var(--lime);font-size:.91rem;padding:4px 8px 3px}.handle:hover{text-decoration:underline}
+.intro{color:#d9dcd3;font-size:1rem;margin-top:4px}
+.stack{display:grid;gap:17px}.card{display:grid;grid-template-rows:minmax(0,1fr) auto;aspect-ratio:1;min-height:310px;isolation:isolate;overflow:hidden;border:1px solid var(--line);border-radius:21px;background:var(--panel);box-shadow:0 10px 26px #0002;transition:border-color .2s,transform .2s}
+@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:#758557}.card:hover .cta{background:#defb9d}}
+.art{position:relative;overflow:hidden;isolation:isolate;margin:0}.art>img,.art>svg.back{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.topline{position:absolute;z-index:2;top:17px;left:19px;right:19px;display:flex;align-items:center;justify-content:space-between;color:inherit;font:600 .61rem/1.2 Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase}
+.topline b{display:inline-flex;align-items:center;gap:7px;font:inherit}.topline b::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.cover-one{background:#25251f;color:#f5f5eb}.cover-one img{object-position:55% 55%;filter:saturate(.8)}
+.cover-one::after{position:absolute;content:"";inset:0;background:linear-gradient(90deg,#0a100beb 0%,#10120e88 45%,#161b1405 85%),linear-gradient(#080b0960,transparent 40%)}
+.cover-one .topline{color:#e3f3c7}.campaign{position:absolute;z-index:1;left:6.2%;bottom:10%;font:700 clamp(2rem,10vw,3.32rem)/.93 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.073em}.campaign em{font-weight:500;font-style:normal;color:var(--lime)}
+.cover-two{background:radial-gradient(ellipse at 103% 88%,#ba2e33 0%,#542025 39%,transparent 73%),#200e12;color:#fff1f0}
+.cover-two .topline{color:#f3c5c7}.plify-type{position:absolute;top:42%;left:6%;font:750 clamp(2.85rem,13vw,4.6rem)/.9 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.095em;z-index:1}
+.plify-type span{color:#ff585a}.screen{position:absolute;left:56%;top:38%;width:71%;margin:0;transform:perspective(550px) rotateY(-12deg) rotateZ(-7deg);transform-origin:0 100%;border:4px solid #36151c;border-radius:9px;background:#fff;box-shadow:0 8px 32px #17070bb0;overflow:hidden}
+.screen img{display:block;width:100%;height:auto}
+.cover-three{background:#d4ed86;color:#1a2717}.cover-three svg.back{color:#9db94a}
+.wake-mark{position:absolute;inset:28% 0 16%;display:grid;place-items:center}.wake-mark img{display:block;width:80%;height:auto}
+.info{padding:17px 21px 18px;border-top:1px solid #ffffff12;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+h2{font:650 clamp(1.55rem,6vw,1.85rem)/1.05 "Helvetica Neue",Arial,sans-serif;letter-spacing:-.052em}
+.info p{font-size:.965rem;color:var(--muted);line-height:1.3;text-wrap:pretty}
+.cta{margin-top:6px;display:inline-flex;align-items:center;gap:8px;min-height:33px;padding:6px 13px;border-radius:99px;background:var(--lime);color:#172013;font:650 .805rem/1.2 Arial,sans-serif;transition:background .2s}
+.cta svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+footer{display:flex;justify-content:space-between;align-items:center;margin:25px 3px 0;color:#a5aa9e;font-size:.76rem}
+@media(max-width:360px){main{width:calc(100% - 24px)}.info{padding:14px 16px}.topline{top:14px;left:15px;right:15px}.portrait{width:75px;height:75px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
 </style>
 </head>
 <body>
-<div class="capa" role="img" aria-label="Dobra de cobre"></div>
-<div class="col">
-  <section class="perfil">
-    <span class="foto"><img src="/assets/pedro.webp" alt="Pedro Yarin" width="589" height="700"></span>
-    <h1>Pedro Yarin</h1>
-    <a class="arroba" href="https://www.instagram.com/silvayarin/" target="_blank" rel="noopener">@silvayarin · Londrina, PR</a>
-    <div class="papeis"><span>Tráfego</span><span>Vídeo</span><span>Automação</span></div>
-    <p>Estratégia, vídeo e tecnologia para a sua marca ganhar visibilidade e conquistar clientes.</p>
-  </section>
-
-  <nav class="links" aria-label="Links">
-    <a class="lk pri" href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20Instagram%20e%20quero%20um%20or%C3%A7amento." target="_blank" rel="noopener">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 01-11.8 7L4 20l1.5-4.1A8 8 0 1120 11.5z"/><path d="M9 9.5c.5 2 2 3.5 4.5 4.5l1.2-1.2 1.8.8v1.6c-4 .4-8.6-4-8.2-8h1.6l.8 1.8z"/></svg></span>
-      <span><b>Solicitar orçamento</b><small>Resposta direto no WhatsApp</small></span><span class="seta" aria-hidden="true">↗</span></a>
-    <a class="lk" href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Quero%20saber%20mais%20sobre%20Gest%C3%A3o%20de%20Tr%C3%A1fego" target="_blank" rel="noopener">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16"/><path d="M5 15l4-4 3 3 6-7"/><path d="M14 7h4v4"/></svg></span>
-      <span><b>Tráfego pago</b><small>Campanhas para atrair o público certo</small></span><span class="seta" aria-hidden="true">↗</span></a>
-    <a class="lk" href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Quero%20saber%20mais%20sobre%20Produ%C3%A7%C3%A3o%20de%20V%C3%ADdeos%20Profissionais" target="_blank" rel="noopener">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span>
-      <span><b>Produção de vídeo</b><small>Conteúdo que conecta e vende</small></span><span class="seta" aria-hidden="true">↗</span></a>
-    <a class="lk" href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Quero%20saber%20mais%20sobre%20Tecnologia%20%2F%20Automa%C3%A7%C3%A3o" target="_blank" rel="noopener">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13h6l-1 8 8-10h-6z"/></svg></span>
-      <span><b>Automação</b><small>Soluções que otimizam seu tempo</small></span><span class="seta" aria-hidden="true">↗</span></a>
-    <a class="lk" href="https://www.instagram.com/silvayarin/" target="_blank" rel="noopener">
-      <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></svg></span>
-      <span><b>Instagram</b><small>Bastidores e trabalhos recentes</small></span><span class="seta" aria-hidden="true">↗</span></a>
-  </nav>
-
-  <section class="marcas">
-    <div class="t">Marcas que fizeram parte da jornada</div>
-    <div class="rail"><div class="trk" id="logos"></div></div>
-  </section>
-
-  <section class="seg">
-    <div class="t">Áreas de atuação</div>
-    <div><span>Beleza</span><span>Estética</span><span>Gastronomia</span><span>Saúde</span><span>Moda</span><span>Varejo</span><span>Educação</span><span>Turismo</span><span>Imobiliário</span><span>Serviços</span></div>
-  </section>
-
-  <footer><b>Pedro Yarin</b>Londrina, Paraná · 43 9 9676-9373</footer>
-</div>
-<script>
-{
-  const marcas = [['ambev','Ambev',28],['pado','Pado',38],['gelaboca','Gelaboca',30],['roma','Roma',32],['adr','ADR',30],['zinco','Zinco',28],['live-colours','Live Colours',30],['mor-salon','MŌR Salon',36],['londrina-norte-shopping','Londrina Norte Shopping',36],['aurora-shopping','Aurora Shopping',36],['agrobar','Agrobar',30],['agroplay','Agroplay',28],['schwarzkopf','Schwarzkopf',30],['folks','Folks',30]];
-  const um = marcas.map(([f, n, h]) => `<img src="/assets/${f}.webp" alt="${n}" style="--h:${h}px" loading="lazy">`).join('');
-  document.getElementById('logos').innerHTML = um + um.replace(/alt="[^"]*"/g, 'alt=""');
-}
-</script>
-</body>
-</html>
+<main>
+<header>
+  <span class="portrait"><img src="/assets/pedro.webp" width="90" height="90" alt="Pedro Yarin"></span>
+  <h1>Pedro Yarin</h1>
+  <a class="handle" href="https://www.instagram.com/silvayarin/">@silvayarin</a>
+  <p class="intro">Tráfego pago, vídeo e automação.</p>
+</header>
+<nav class="stack" aria-label="Links do Pedro">
+  <a class="card" aria-labelledby="budget-title budget-action" href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20Instagram%20e%20quero%20um%20or%C3%A7amento.">
+    <div class="art cover-one" aria-hidden="true">
+      <img src="/v2/media/bastidores.webp" width="900" height="673" fetchpriority="high" alt="">
+      <div class="topline"><b>Projetos</b><span>01 / 03</span></div>
+      <span class="campaign">Sua próxima<br><em>campanha.</em></span>
+    </div>
+    <div class="info"><h2 id="budget-title">Orçamento</h2><p>Me conte o que você quer criar para a sua marca.</p>
+      <span class="cta" id="budget-action"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.6a8.8 8.8 0 0 1-13 7.8L3 21l1.5-4.9A8.8 8.8 0 1 1 21 11.6Z"/><path d="M8.5 7.9c-.8 1 .1 3.4 2 5.3s4.4 2.7 5.4 1.9l.4-1.2-2-1-1 1c-1.5-.6-2.7-1.8-3.2-3.1l.8-1-1-2Z"/></svg>Falar no WhatsApp</span>
+    </div>
+  </a>
+  <a class="card" aria-labelledby="plify-title plify-action" href="https://plifybr.vercel.app">
+    <div class="art cover-two" aria-hidden="true">
+      <svg class="back" viewBox="0 0 446 280" preserveAspectRatio="xMidYMid slice" fill="none"><g stroke="#ff7278" stroke-opacity=".23" stroke-width=".85"><path d="M-30 190C55 298 124 280 213 215s130-100 274-38M-30 197C55 305 124 287 213 222s130-100 274-38M-30 204C55 312 124 294 213 229s130-100 274-38M-30 211C55 319 124 301 213 236s130-100 274-38M-30 218C55 326 124 308 213 243s130-100 274-38"/></g></svg>
+      <div class="topline"><b>Ferramenta</b><span>02 / 03</span></div>
+      <span class="plify-type">Plify<span>.</span></span><div class="screen"><img loading="lazy" width="700" height="398" src="/v2/media/plify-propostas.webp" alt=""></div>
+    </div>
+    <div class="info"><h2 id="plify-title">Plify</h2><p>Envie propostas por link e acompanhe seus contratos.</p>
+      <span class="cta" id="plify-action">Conhecer a Plify <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5h10v10M19 5 6 18"/></svg></span>
+    </div>
+  </a>
+  <a class="card" aria-labelledby="wake-title wake-action" href="https://www.instagram.com/wake.com.br/">
+    <div class="art cover-three" aria-hidden="true">
+      <svg class="back" viewBox="0 0 446 280" preserveAspectRatio="xMidYMid slice" fill="none"><g stroke="currentColor" stroke-width="1.35" transform="rotate(-27 310 160)"><ellipse cx="355" cy="202" rx="245" ry="84"/><ellipse cx="355" cy="202" rx="254" ry="91"/><ellipse cx="355" cy="202" rx="263" ry="98"/><ellipse cx="355" cy="202" rx="272" ry="105"/><ellipse cx="355" cy="202" rx="281" ry="112"/><ellipse cx="355" cy="202" rx="290" ry="119"/><ellipse cx="355" cy="202" rx="299" ry="126"/><ellipse cx="355" cy="202" rx="308" ry="133"/><ellipse cx="355" cy="202" rx="317" ry="140"/><ellipse cx="355" cy="202" rx="326" ry="147"/></g></svg>
+      <div class="topline"><b>Aceleradora</b><span>03 / 03</span></div>
+      <span class="wake-mark"><img src="/assets/wake.svg" width="1200" height="300" loading="lazy" alt=""></span>
+    </div>
+    <div class="info"><h2 id="wake-title">Wake Aceleradora</h2><p>Conheça os projetos e os bastidores da Wake.</p>
+      <span class="cta" id="wake-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r=".7" fill="currentColor" stroke="none"/></svg>Ver no Instagram</span>
+    </div>
+  </a>
+</nav>
+<footer><span>Pedro Yarin</span><span>Londrina, PR</span></footer>
+</main>
+</body></html>
