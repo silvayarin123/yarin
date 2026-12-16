@@ -3,5 +3,17 @@
   "framework": null,
   "buildCommand": "",
   "outputDirectory": ".",
-  "cleanUrls": true
+  "cleanUrls": true,
+  "routes": [
+    {
+      "src": "^/$",
+      "has": [
+        {
+          "type": "host",
+          "value": "pyarin.vercel.app"
+        }
+      ],
+      "dest": "/v2/index.html"
+    }
+  ]
 }

@@ -9,108 +9,192 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Pedro Yarin | Orçamento, Plify, Wake e YouTube">
 <meta property="og:description" content="Tráfego pago, produção de vídeo e automação. Os links do @silvayarin em um só lugar.">
-<meta property="og:image" content="https://yarin-five.vercel.app/assets/pedro-capa-horizontal.webp">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://yarin-five.vercel.app/v2/">
+<meta property="og:image" content="https://pyarin.vercel.app/v2/media/retrato-canal.webp">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="https://pyarin.vercel.app/">
 <title>Pedro Yarin | Orçamento, Plify, Wake e YouTube</title>
-<link rel="preload" href="/v2/fonts/lufga-bold.woff" as="font" type="font/woff" crossorigin>
-<link rel="preload" href="/v2/fonts/lufga-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/v2/fonts/lufga-light.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="/v2/fonts/lufga-semibold.woff" as="font" type="font/woff" crossorigin>
 <style>
-@font-face{font-family:Lufga;src:url("/v2/fonts/lufga-regular.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}
-@font-face{font-family:Lufga;src:url("/v2/fonts/lufga-medium.woff") format("woff");font-weight:500;font-style:normal;font-display:swap}
-@font-face{font-family:Lufga;src:url("/v2/fonts/lufga-bold.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}
-:root{color-scheme:dark;background:#101112;--page:#101112;--ink:#21150c;--paper:#f0e0c7;--linen:#eae6db;--wood:#b48e69;--muted:#574337;--derby:#4e1e15;--type:Lufga,sans-serif;font-family:var(--type);font-synthesis:none}
-*,*::before,*::after{box-sizing:border-box;font-family:var(--type);font-style:normal}
-body{margin:0;min-height:100vh;background:var(--page);color:var(--linen);font:400 1rem/1.45 var(--type);-webkit-font-smoothing:antialiased}
-h1,h2,p{margin:0}a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}a:focus-visible{outline:3px solid var(--paper);outline-offset:4px}
-main{width:min(calc(100% - 32px),446px);margin:auto;padding:clamp(28px,5.5vh,60px) 0 max(28px,env(safe-area-inset-bottom))}
-header{text-align:center;margin:0 auto 26px}.portrait{display:block;width:88px;height:88px;padding:4px;border:1.5px solid var(--wood);border-radius:50%;margin:0 auto 13px}.portrait img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
-h1{font-size:clamp(2.25rem,8.8vw,2.85rem);line-height:1;letter-spacing:-.055em;font-weight:700}.handle{display:inline-block;color:var(--paper);font-size:.91rem;font-weight:500;padding:4px 8px 3px}.handle:hover{text-decoration:underline}.intro{color:var(--linen);font-size:1rem;margin-top:4px}
-.stack{display:grid;gap:17px}.card{display:grid;grid-template-rows:minmax(0,1fr) auto;aspect-ratio:1;min-height:310px;isolation:isolate;overflow:hidden;border:1px solid #594a40;border-radius:21px;background:#fffdf8;color:var(--ink);box-shadow:0 5px 17px #0002;transition:border-color .2s,transform .2s}
-@media(hover:hover){.card:hover{transform:translateY(-3px);border-color:var(--wood)}.card:hover .cta{background:var(--ink)}}
-/* Four covers, one light paper stock. The surrounding page stays graphite. */
-.art{
-  --print:#2b231d;--accent:#734930;--rule:#6b49333d;
-  --light:18% 22%;--sand:98% 100%;--angle:128deg;
-  position:relative;isolation:isolate;overflow:hidden;container-type:inline-size;
-  color:var(--print);
-  background:
-    radial-gradient(ellipse 74% 94% at var(--light),#fffefaf2 0%,#fffdf480 42%,#fffdf400 84%),
-    radial-gradient(ellipse 78% 98% at var(--sand),#d5b391bf 0%,#e3c7a683 38%,#e8ceb000 86%),
-    linear-gradient(var(--angle),#faf7f1 4%,#f4eadb 56%,#ede0cf 100%);
+@font-face{font-family:Lufga;src:url('/v2/fonts/lufga-light.woff') format('woff');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:Lufga;src:url('/v2/fonts/lufga-semibold.woff') format('woff');font-weight:600;font-style:normal;font-display:swap}
+:root{
+  color-scheme:dark;
+  --canvas:#101112;--card:#1b1b1a;--line:#ffffff18;--text:#faf7f1;--sub:#c2bdb6;--faint:#b5afa8;
+  --almond:#f0e0c7;--coffee:#21150c;--teak:#b48e69;--cocoa:#74513b;--font:Lufga,sans-serif;
+  font-family:var(--font);font-synthesis:none;background:var(--canvas);-webkit-text-size-adjust:100%
 }
-.cover-one{--light:17% 35%;--sand:95% 87%}
-.cover-two{--light:12% 75%;--sand:90% 27%;--angle:46deg}
-.cover-three{--light:52% 46%;--sand:101% 108%;--angle:154deg}
-.cover-four{--light:17% 32%;--sand:79% 100%;--angle:115deg}
-.folio{position:absolute;z-index:3;top:6%;left:6%;right:6%;display:flex;justify-content:space-between;align-items:center;gap:8px;padding-bottom:2.1%;border-bottom:1px solid var(--rule);color:#594b40;font:500 clamp(.61rem,2.5cqw,.73rem)/1.1 var(--type);letter-spacing:.13em;text-transform:uppercase}
-.folio strong{font-weight:500;display:flex;gap:6px;align-items:center}.folio strong::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--accent)}.folio span{letter-spacing:.08em;font-variant-numeric:tabular-nums}
-.poster-title{margin:0;font:700 clamp(26px,10.6cqw,48px)/1 var(--type);letter-spacing:-.055em}
-.poster-title .accent{display:block;font-weight:500;color:var(--accent);letter-spacing:-.052em}
-.cover-one .poster-title{position:absolute;z-index:2;left:6%;top:52%;transform:translateY(-50%);max-width:49%}
-.brief-print{position:absolute;right:6%;top:26%;width:40%;height:60%;transform:rotate(5deg);padding:1.4% 1.4% 4.1%;background:#fffdf8;border:1px solid #d1c6b6;box-shadow:1px 5px 9px #39291621}
-.brief-print img{width:100%;height:100%;object-fit:cover;object-position:63% 50%;display:block;filter:saturate(.78)}
-.brief-print::after{content:"";position:absolute;top:-3.7%;left:30%;width:42%;height:10%;background:#d5c4a8d9;transform:rotate(-9deg);clip-path:polygon(0 8%,98% 0,100% 94%,2% 100%)}
-.brief-caption,.channel-by{position:absolute;left:6%;bottom:8%;font:500 clamp(.64rem,2.75cqw,.8rem)/1.15 var(--type);color:#605043}
-.plify-copy{position:absolute;left:6%;top:50%;transform:translateY(-50%);max-width:41%}
-.plify-name{display:block;font:700 clamp(34px,13.2cqw,60px)/.9 var(--type);letter-spacing:-.085em}.plify-name span{color:var(--accent)}
-.plify-note{display:block;margin-top:.65em;font:400 clamp(.72rem,3.2cqw,.94rem)/1.16 var(--type);color:#584a3f}
-.app-window{position:absolute;top:29%;left:49%;width:59%;border-radius:7px;overflow:hidden;background:#fff;border:1px solid #c6b7a4;box-shadow:0 3px 5px #37210d0d,0 12px 22px -6px #67412036}
-.app-bar{display:flex;gap:3px;align-items:center;height:4.5cqw;padding:0 5%;background:#eee7da;border-bottom:1px solid #ddcfbd}.app-bar i{height:3px;width:3px;background:#aa9884;border-radius:50%}
-.app-window img{width:100%;height:auto;display:block}.plify-foot{position:absolute;bottom:8%;left:6%;display:flex;gap:4px;align-items:center}.plify-foot i{height:3px;width:5cqw;background:#cabca8}.plify-foot i:first-child{background:var(--accent)}
-.wake-contour{position:absolute;inset:17% 0 0;width:100%;height:83%;color:#bdac98}
-.wake-lock{position:absolute;left:12%;right:12%;top:54%;transform:translateY(-50%);text-align:center}
-.wake-lock img{display:block;width:100%;height:auto}.wake-lock span{display:block;margin-top:.14em;font:500 clamp(.85rem,3.8cqw,1.08rem)/1.18 var(--type);letter-spacing:-.02em;color:var(--accent)}
-.channel-photo{position:absolute;right:0;bottom:0;width:49%;height:84%;overflow:hidden;
-  -webkit-mask-image:linear-gradient(90deg,transparent 0%,#0005 9%,#000 27%);
-  mask-image:linear-gradient(90deg,transparent 0%,#0005 9%,#000 27%)}
-.channel-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;display:block;filter:saturate(.92) sepia(.09);-webkit-mask-image:linear-gradient(180deg,transparent,#000 10%);mask-image:linear-gradient(180deg,transparent,#000 10%);}
-.channel-title{position:absolute;z-index:1;left:6%;top:50%;transform:translateY(-50%);font-size:clamp(24px,9.4cqw,42px)}
-.channel-by{display:flex;gap:.5em;align-items:center}.channel-by svg{width:1.55em;height:auto;color:var(--accent)}
-.info{padding:17px 21px 18px;border-top:1px solid #4e1e151c;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-h2{font-weight:700;font-size:clamp(1.55rem,6vw,1.85rem);line-height:1.05;letter-spacing:-.05em}
-.info p{font-size:.95rem;color:var(--muted);line-height:1.32;text-wrap:pretty}
-.cta{margin-top:6px;display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:6px 14px;border-radius:99px;background:var(--derby);color:var(--linen);font:500 .84rem/1.2 var(--type);transition:background .2s}
-.cta svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-footer{display:flex;justify-content:space-between;align-items:center;margin:25px 3px 0;color:var(--paper);font-size:.76rem}
-@media(max-width:360px){main{width:calc(100% - 24px)}.info{padding:14px 16px}.portrait{width:78px;height:78px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}.card:hover{transform:none}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;font-family:var(--font);font-style:normal}
+body{
+  min-height:100vh;min-height:100svh;background:var(--canvas);color:var(--text);font-size:1rem;font-weight:300;
+  padding:calc(44px + env(safe-area-inset-top)) calc(16px + env(safe-area-inset-right)) calc(40px + env(safe-area-inset-bottom)) calc(16px + env(safe-area-inset-left));
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility
+}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+a:focus-visible{outline:3px solid var(--almond);outline-offset:4px}
+h1,h2,h3,b,strong{font-weight:600}
+p,h1,h2,h3{overflow-wrap:break-word}
+img,svg{display:block;max-width:100%}
+main{max-width:460px;margin:auto}
+header{text-align:center}
+.profile{display:block;width:116px;height:116px;margin:0 auto 22px;padding:3px;border-radius:50%;
+  background:conic-gradient(from 211deg,#e9cdac,#7d6349 15%,#302921 32%,#f8e7ce 57%,#a17c5d 74%,#44392e 88%,#e9cdac)}
+.profile img{border:4px solid var(--canvas);width:100%;height:100%;object-fit:cover;border-radius:inherit}
+h1{font-size:clamp(30px,8.6vw,38px);letter-spacing:-.045em;line-height:1.05}
+.bio{font-size:15.5px;line-height:1.55;margin:14px auto 0;max-width:350px;color:var(--sub);text-wrap:balance}
+.bio strong{color:var(--text)}
+.quote{
+  display:flex;gap:14px;align-items:center;position:relative;overflow:hidden;margin:26px 0 0;padding:16px 16px 16px 14px;
+  background:linear-gradient(126deg,#faeedb,#ecd6bb 62%,#dfc09d);color:var(--coffee);border-radius:22px;
+  box-shadow:inset 0 1px #ffffff70,0 15px 30px -20px #ad825059;transition:transform .2s ease
+}
+.quote::after{content:"";position:absolute;inset:0 auto 0 -55%;width:38%;background:linear-gradient(100deg,transparent,#ffffff54,transparent);transform:skewX(-18deg);pointer-events:none;animation:sweep 5.8s ease-in-out 1.5s infinite}
+@keyframes sweep{0%,68%{left:-55%}100%{left:135%}}
+.symbol,.open{display:grid;place-items:center;flex:none}
+.symbol{border-radius:15px;width:48px;height:48px;background:#40240b14}
+.symbol svg{width:25px;height:25px}
+.open{width:38px;height:38px;border-radius:12px;background:var(--coffee);color:var(--almond)}
+.open svg{width:17px;height:17px;transition:transform .2s}
+.label{flex:1;min-width:0}
+.label strong,.label small{display:block}
+.label strong{font-size:18px;letter-spacing:-.025em;line-height:1.15}
+.label small{margin-top:4px;font-size:13.5px;line-height:1.3;color:#503b29}
+h2{margin:44px 2px 16px;font-size:22px;letter-spacing:-.03em;line-height:1.1}
+nav{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.item{display:block;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 20px 42px -30px #000;transition:transform .2s,border-color .2s}
+.cover{
+  position:relative;isolation:isolate;aspect-ratio:16/9;container-type:inline-size;overflow:hidden;
+  color:var(--coffee);background:
+    radial-gradient(ellipse 86% 80% at 16% 10%,#fffef9 0%,#fffdf700 86%),
+    radial-gradient(ellipse 72% 86% at 98% 100%,#dbc3a8b3 0%,#e7d4bd00 86%),
+    linear-gradient(123deg,#faf7f1,#f4ecdf 65%,#e8d9c7)
+}
+.cover::after{content:"";position:absolute;inset:57% 0 0;background:linear-gradient(transparent,#2c1b0919);pointer-events:none;z-index:1}
+.scene{width:100%;height:100%;position:absolute;inset:0;transition:transform .5s ease}
+.tag{position:absolute;bottom:12px;left:12px;z-index:2;display:inline-flex;align-items:center;gap:6px;background:#191611d9;color:#fffdf7;border-radius:30px;padding:6px 10px;font-size:10.5px;font-weight:600;line-height:1;letter-spacing:.075em;text-transform:uppercase}
+.tag::before{content:"";background:var(--almond);width:6px;height:6px;border-radius:50%}
+.caption{display:flex;gap:14px;align-items:center;padding:16px 16px 18px}
+.summary{flex:1;min-width:0}
+.summary h3{font-size:18px;line-height:1.2;letter-spacing:-.025em}
+.summary p{font-size:13.5px;line-height:1.45;margin-top:5px;color:var(--sub)}
+.action{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:6px;background:var(--almond);color:var(--coffee);border-radius:99px;font-weight:600;font-size:13px;line-height:1;letter-spacing:-.01em;padding:10px 14px;transition:background .2s}
+.action svg{width:14px;height:14px;transition:transform .2s}
+footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:44px;padding-top:20px;border-top:1px solid var(--line);font-size:12px;color:var(--faint)}
+footer a{font-weight:600}footer a:hover{color:var(--almond)}
+/* Capas 16:9. Os textos são HTML e usam a mesma Lufga do restante da página. */
+.brand{position:absolute;top:8%;left:5.4%;font-weight:600;display:flex;gap:.36em;align-items:center;font-size:3.6cqw;line-height:1;letter-spacing:-.055em}
+.cover-title{font-size:6.65cqw;line-height:1.02;font-weight:600;letter-spacing:-.052em}
+.cover-title span{color:var(--cocoa)}
+.plify .brand{font-size:4.6cqw;letter-spacing:-.075em;gap:0}
+.plify .brand span{color:#8c6247}
+.plify .cover-title{position:absolute;left:8%;right:8%;top:28%;text-align:center}
+.paper{position:absolute;top:62%;left:28%;width:44%;display:flex;align-items:center;gap:6%;background:#fffdf8;padding:2.3% 3%;border:1px solid #d9cabc;border-radius:2.3cqw;box-shadow:0 7px 22px -9px #6642224f,0 4px 0 -1px #f4ebde,0 5px 0 -1px #cbbca9}
+.paper svg{width:12%;height:auto;flex:none;color:#724835}.paper .done{padding:1%;border-radius:50%;width:13%;margin-left:auto;color:#fff;background:#76543d}
+.paper span{line-height:1.1;font-size:2.45cqw;letter-spacing:-.02em;font-weight:600}
+.wake .brand{left:3%;width:22%;top:6.8%}.wake .brand img{width:100%;height:auto}
+.wake .cover-title{position:absolute;top:49%;left:6%;right:6%;transform:translateY(-50%);text-align:center;font-size:6.2cqw}
+.wake-line{position:absolute;inset:0;width:100%;height:100%;color:#ba9c7a;opacity:.72}
+.yt-photo{position:absolute;inset:0 0 0 auto;width:49%;height:100%;object-fit:cover;object-position:50% 26%;filter:saturate(.85) sepia(.08);-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%);mask-image:linear-gradient(90deg,transparent,#000 34%)}
+.youtube .brand svg{width:1.4em;height:auto}
+.youtube .cover-title{position:absolute;left:5.4%;top:49%;transform:translateY(-50%);font-size:8.8cqw}
+@media(hover:hover){
+  .item:hover,.quote:hover{transform:translateY(-2px)}
+  .item:hover{border-color:#b48e69b3}
+  .item:hover .scene{transform:scale(1.025)}
+  .item:hover .action{background:#fff2df}
+  .item:hover .action svg{transform:translateX(2px)}
+  .quote:hover .open svg{transform:rotate(45deg)}
+}
+@media(max-width:374px){
+  body{padding-top:calc(32px + env(safe-area-inset-top))}
+  .profile{width:100px;height:100px;margin-bottom:18px}
+  .bio{font-size:14.5px}.quote{gap:11px;padding:14px 12px}.symbol{width:42px;height:42px;border-radius:13px}
+  .open{width:34px;height:34px}.label strong{font-size:16.5px}.label small{font-size:12.5px}
+  h2{margin-top:36px;font-size:20px}.caption{gap:12px;padding:14px 14px 16px}.summary h3{font-size:17px}.summary p{font-size:13px}
+  .action{font-size:12.5px;padding:9px 12px}.tag{font-size:9.5px;left:10px;bottom:10px}
+}
+@media(max-width:339px){
+  .caption{flex-direction:column;align-items:stretch}.action{padding-block:11px}.label small{font-size:12px}
+}
+@media(max-height:500px) and (orientation:landscape){
+  body{padding-top:calc(24px + env(safe-area-inset-top))}.profile{width:88px;height:88px;margin-bottom:14px}
+}
+@media(prefers-reduced-motion:no-preference){
+  @keyframes arrive{from{opacity:.03;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+  header,.quote,h2,nav{animation:arrive .4s ease-out backwards}.quote{animation-delay:.05s}h2,nav{animation-delay:.1s}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<header>
-  <span class="portrait"><img src="/v2/media/retrato-canal.webp" width="560" height="560" alt="Pedro Yarin"></span>
-  <h1>Pedro Yarin</h1>
-  <a class="handle" href="https://www.instagram.com/silvayarin/">@silvayarin</a>
-  <p class="intro">Tráfego pago, vídeo e automação.</p>
-</header>
-<nav class="stack" aria-label="Links do Pedro">
-  <a class="card" aria-labelledby="budget-title budget-action" href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20Instagram%20e%20quero%20um%20or%C3%A7amento.">
-    <div class="art cover-one" aria-hidden="true"><div class="folio"><strong>Projetos</strong><span>01 / 04</span></div><div class="brief-print"><img src="/v2/media/bastidores.webp" width="900" height="673" fetchpriority="high" alt=""></div><div class="poster-title">Vamos<br><span class="accent">criar?</span></div><span class="brief-caption">Seu próximo projeto</span></div>
-    <div class="info"><h2 id="budget-title">Orçamento</h2><p>Me conte o que você quer criar para a sua marca.</p>
-      <span class="cta" id="budget-action"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 11.6a8.8 8.8 0 0 1-13 7.8L3 21l1.5-4.9A8.8 8.8 0 1 1 21 11.6Z"/><path d="M8.5 7.9c-.8 1 .1 3.4 2 5.3s4.4 2.7 5.4 1.9l.4-1.2-2-1-1 1c-1.5-.6-2.7-1.8-3.2-3.1l.8-1-1-2Z"/></svg>Falar no WhatsApp</span>
-    </div>
+  <header>
+    <a class="profile" href="https://www.instagram.com/silvayarin/" aria-label="Instagram de Pedro Yarin">
+      <img src="/v2/media/retrato-canal.webp" alt="Pedro Yarin" fetchpriority="high" width="560" height="560">
+    </a>
+    <h1>Pedro Yarin</h1>
+    <p class="bio">Ajudo marcas a conquistar clientes com <strong>tráfego pago, vídeo e automação.</strong></p>
+  </header>
+  <a href="https://wa.me/5543996769373?text=Ol%C3%A1%2C%20Pedro%21%20Vim%20pelo%20Instagram%20e%20quero%20um%20or%C3%A7amento." class="quote">
+    <span class="symbol" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.3 11.8a9.3 9.3 0 0 1-13.7 8.3L2.4 21.5l1.4-5.1a9.3 9.3 0 1 1 17.5-4.6Z"/><path fill="currentColor" stroke="none" d="M8.9 6.9c.3 0 .5.1.6.4l1 2.2c.1.3.1.5-.1.7l-.7.9c-.1.1-.1.3 0 .5a8 8 0 0 0 3.6 3c.2.1.4 0 .5-.1l1-1.2c.1-.2.3-.2.6-.1l2.1 1c.3.1.4.3.4.5-.1 1-.5 1.8-1.4 2.2-1.3.7-3 .1-4.4-.6-2-1-3.7-2.6-4.9-4.5-.8-1.3-1.1-2.8.1-4.3.5-.6 1-.6 1.6-.6Z"/></svg>
+    </span>
+    <span class="label"><strong>Solicitar orçamento</strong><small>Fale comigo pelo WhatsApp</small></span>
+    <span class="open" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 18 18 6M7 6h11v11"/></svg></span>
   </a>
-  <a class="card" aria-labelledby="plify-title plify-action" href="https://plifybr.vercel.app">
-    <div class="art cover-two" aria-hidden="true"><div class="folio"><strong>Ferramenta</strong><span>02 / 04</span></div><div class="plify-copy"><span class="plify-name">Plify<span>.</span></span><span class="plify-note">Propostas<br>por link.</span></div><div class="app-window"><div class="app-bar"><i></i><i></i><i></i></div><img src="/v2/media/plify-propostas.webp" width="700" height="398" loading="lazy" alt=""></div><span class="plify-foot"><i></i><i></i><i></i></span></div>
-    <div class="info"><h2 id="plify-title">Plify</h2><p>Envie propostas por link e acompanhe seus contratos.</p>
-      <span class="cta" id="plify-action">Conhecer a Plify <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5h10v10M19 5 6 18"/></svg></span>
-    </div>
-  </a>
-  <a class="card" aria-labelledby="wake-title wake-action" href="https://www.instagram.com/wake.com.br/">
-    <div class="art cover-three" aria-hidden="true"><div class="folio"><strong>Aceleradora</strong><span>03 / 04</span></div><svg class="wake-contour" viewBox="0 0 440 230" fill="none" preserveAspectRatio="none" focusable="false"><g stroke="currentColor" stroke-width="1"><path d="M-20 85Q35 45 84-20m-104 116Q48 50 98-20m-118 127Q59 55 112-20m-132 139Q70 61 125-20"/><path d="M308 250q70-95 152-119m-136 119q65-84 136-105m-119 105q58-73 119-91m-101 91q50-60 101-75"/></g></svg><div class="wake-lock"><img src="/assets/wake.svg" width="1200" height="300" loading="lazy" alt=""><span>Clareza em movimento.</span></div></div>
-    <div class="info"><h2 id="wake-title">Wake Aceleradora</h2><p>Conheça os projetos e os bastidores da Wake.</p>
-      <span class="cta" id="wake-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r=".7" fill="currentColor" stroke="none"/></svg>Ver no Instagram</span>
-    </div>
-  </a>
-  <a class="card" aria-labelledby="youtube-title youtube-action" href="https://www.youtube.com/@Silvayarin">
-    <div class="art cover-four" aria-hidden="true"><div class="folio"><strong>YouTube</strong><span>04 / 04</span></div><div class="channel-photo"><img src="/v2/media/retrato-canal.webp" width="560" height="560" loading="lazy" alt=""></div><div class="poster-title channel-title">Marketing<span class="accent">na prática.</span></div><span class="channel-by"><svg viewBox="0 0 28 20" focusable="false"><rect width="28" height="20" rx="5" fill="currentColor"/><path d="m11 5.5 8 4.5-8 4.5Z" fill="#fffdf8"/></svg>@Silvayarin</span></div>
-    <div class="info"><h2 id="youtube-title">YouTube</h2><p>Veja os vídeos que publico no canal @Silvayarin.</p>
-      <span class="cta" id="youtube-action"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="4.5"/><path d="m10 9 5 3-5 3Z" fill="currentColor" stroke="none"/></svg>Assistir no YouTube</span>
-    </div>
-  </a>
-</nav>
-<footer><span>Pedro Yarin</span><span>Londrina, PR</span></footer>
+
+  <h2 id="projects">Projetos e conteúdo</h2>
+  <nav aria-labelledby="projects">
+    <a class="item" href="https://plifybr.vercel.app">
+      <div class="cover plify" aria-hidden="true">
+        <div class="scene">
+          <div class="brand">Plify<span>.</span></div>
+          <div class="cover-title">Do primeiro contato<br>ao <span>contrato assinado.</span></div>
+          <div class="paper">
+            <svg viewBox="0 0 22 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"><path d="M4 2h9l5 5v15H4zM13 2v6h5M7 12h8m-8 4h6"/></svg>
+            <span>Proposta comercial</span>
+            <svg class="done" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 9 3 3 7-7"/></svg>
+          </div>
+        </div>
+        <span class="tag">Plataforma</span>
+      </div>
+      <div class="caption">
+        <div class="summary"><h3>Plify</h3><p>Envie propostas por link e acompanhe seus contratos.</p></div>
+        <span class="action">Acessar <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+      </div>
+    </a>
+
+    <a class="item" href="https://www.instagram.com/wake.com.br/">
+      <div class="cover wake" aria-hidden="true">
+        <div class="scene">
+          <svg class="wake-line" viewBox="0 0 460 259" fill="none" stroke="currentColor" stroke-width=".85"><path d="M331 0Q420 21 460 92M351 0Q427 20 460 78M371 0Q433 19 460 64M391 0Q439 19 460 50M0 164Q40 235 129 259M0 178Q34 238 109 259M0 192Q27 238 89 259M0 206Q21 241 69 259"/></svg>
+          <div class="brand"><img src="/assets/wake.svg" alt="" width="1200" height="300" loading="lazy"></div>
+          <div class="cover-title">O próximo nível<br>da sua marca começa<br><span>com direção.</span></div>
+        </div>
+        <span class="tag">Aceleradora</span>
+      </div>
+      <div class="caption">
+        <div class="summary"><h3>Wake</h3><p>Conheça os projetos e os bastidores da Wake no Instagram.</p></div>
+        <span class="action">Conhecer <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+      </div>
+    </a>
+
+    <a class="item" href="https://www.youtube.com/@Silvayarin">
+      <div class="cover youtube" aria-hidden="true">
+        <div class="scene">
+          <img class="yt-photo" src="/v2/media/retrato-canal.webp" alt="" width="560" height="560" loading="lazy">
+          <div class="brand"><svg viewBox="0 0 28 20"><rect width="28" height="20" rx="5.5" fill="#74513b"/><path d="M11 5.5 19 10l-8 4.5Z" fill="#fffdf8"/></svg>YouTube</div>
+          <div class="cover-title">Marketing<br><span>na prática.</span></div>
+        </div>
+        <span class="tag">Canal</span>
+      </div>
+      <div class="caption">
+        <div class="summary"><h3>YouTube</h3><p>Vídeos sobre marketing, campanhas e produção de conteúdo.</p></div>
+        <span class="action">Assistir <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+      </div>
+    </a>
+  </nav>
+  <footer><span>© 2026 Pedro Yarin</span><a href="https://www.instagram.com/silvayarin/">@silvayarin</a></footer>
 </main>
-</body></html>
+</body>
+</html>
